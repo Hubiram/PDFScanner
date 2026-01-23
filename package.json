@@ -9,10 +9,15 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@langchain/community": "^1.1.6",
+    "@langchain/core": "^1.1.16",
+    "@langchain/ollama": "^1.2.1",
+    "chromadb": "^3.2.2",
     "class-variance-authority": "^0.7.1",
-    "llamaindex": "^0.12.1",
+    "langchain": "^1.2.12",
     "lucide-react": "^0.562.0",
-    "next": "14.2.35",
+    "next": "^15.0.0",
+    "pdf-parse": "^1.1.1",
     "radix-ui": "^1.4.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -20,10 +25,27 @@
   },
   "devDependencies": {
     "@types/node": "^20.19.30",
+    "@types/pdf-parse": "^1.1.5",
     "@types/react": "^18.3.27",
     "@types/react-dom": "^18.3.7",
     "postcss": "^8.5.6",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.9.3"
-  }
+  },
+  "description": "This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hubiram/PDFScanner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hubiram/PDFScanner/issues"
+  },
+  "homepage": "https://github.com/Hubiram/PDFScanner#readme"
 }
