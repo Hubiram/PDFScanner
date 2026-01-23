@@ -1,0 +1,16 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Summary {
+  id        String   @id @default(cuid())
+  title     String?
+  filename  String
+  summary   String
+  createdAt DateTime @default(now())
+}
