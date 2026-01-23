@@ -95,4 +95,17 @@ function splitTextIntoChunks(text: string, chunkSize: number, overlap: number): 
 
 export async function createChatEngineFromDocs() {
   // Stub implementation - chat functionality removed due to import issues
-  console.log("Chat engine creation skipped 
+  console.log("Chat engine creation skipped - functionality not available");
+}
+
+export async function chat(query: string) {
+  // Stub implementation - chat functionality removed due to import issues
+  console.log(`Chat query skipped: ${query}`);
+  return { response: "Chat functionality is currently unavailable due to import issues.", metadata: [] };
+}
+
+export async function resetChatEngine() {
+  // Stub implementation - chat functionality removed due to import issues
+  console.log("Chat engine reset skipped - functionality not available");
+}
+
