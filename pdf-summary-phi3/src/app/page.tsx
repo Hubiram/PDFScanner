@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import { useState } from "react";
@@ -31,6 +32,7 @@ export default function HomePage() {
       } else {
         setSummary(data.summary);
       }
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
     } catch (err: any) {
       setError("Request failed");
     } finally {
@@ -41,7 +43,7 @@ export default function HomePage() {
   return (
     <main className="min-h-screen flex flex-col items-center p-8 gap-6">
       <h1 className="text-2xl font-semibold">
-        PDF Summarizer (Phi-3 + LangChain)
+        PDF Summarizer
       </h1>
 
       <form

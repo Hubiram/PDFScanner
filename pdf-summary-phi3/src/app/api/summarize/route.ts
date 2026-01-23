@@ -59,10 +59,9 @@ PDF CONTENT:
 """${textForSummary}"""
     `.trim();
 
-    // 3. Invoke Phi-3 via LangChain
-    const summary = await phi3.invoke(prompt); // LangChain Ollama integration. [web:6]
+    const aiMessage = await phi3.invoke(prompt);
+    const summary = aiMessage.text;
 
-    // 4. Persist summary only (no PDF text)
     const created = await prisma.summary.create({
       data: {
         filename: file.name,
