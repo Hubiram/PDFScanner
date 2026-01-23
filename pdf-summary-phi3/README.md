@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# PDF Summary with Phi3
 
-First, run the development server:
+## Installation & Setup
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 1. Install Ollama
+1. Visit [ollama.ai](https://ollama.ai)
+2. Download and install Ollama for your operating system
+3. Follow the installation wizard
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Run Phi3 Model Locally
+1. Open a terminal/command prompt
+2. Run:
+    ```bash
+    ollama run phi3
+    ```
+3. Wait for the model to download and start (first run takes time)
+4. Ollama will run on `http://localhost:11434` by default
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Start Development Server
+1. In a new terminal, navigate to the project directory:
+    ```bash
+    cd "/pdf-summary-phi3"
+    ```
+2. Install dependencies:
+    ```bash
+    npm install
+    ```
+3. Run the development server:
+    ```bash
+    npm run dev
+    ```
+4. Open your browser and visit `http://localhost:3000`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Requirements
+- Node.js 16+
+- Ollama installed and running
+- Phi3 model loaded in Ollama
